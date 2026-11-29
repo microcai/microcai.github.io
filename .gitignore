@@ -166,3 +166,6 @@ pip-log.txt
 .DS_Store
 *.md.backup
 .screenshots
+
+# 给临时工作目录添加忽略规则
+temp_work/
