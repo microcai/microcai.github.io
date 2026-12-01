@@ -39,7 +39,7 @@ emerge qemu -av --root=/usr/arm-unknow-linux-gnueabi/ -O
 ```bash
 echo
 ':arm:M::\x7fELF\x01\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x28\x00:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/arm-unknow-linux-gnueabi/usr/bin/qemu-arm:'
-> > /proc/sys/fs/binfmt_misc/register
+>> /proc/sys/fs/binfmt_misc/register
 ```
 
 当然，要需要第三个主角，一个 bash
