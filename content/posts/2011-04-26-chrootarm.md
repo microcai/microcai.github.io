@@ -15,29 +15,38 @@ url: /2011/04/26/chrootarm.html
 
 我们的第一个主角就出来了。我们需要 busybox
 
+```bash
 USE="-ipv6 static -pam make-symlinks" \
         arm-unknow-linux-gnueabi-emerge busybox -av
+```
 
 之后我们的 /usr/arm-unknow-linux-gnueabi/ 其实已经可以作为一个基本完整的
 arm 系统的根目录了。
 
 我们需要第二个主角，一个解释器。qemu-user !
 
+```bash
 export QEMU_USER_TARGETS="arm"
 export USE="-* static"
 emerge qemu -av --root=/usr/arm-unknow-linux-gnueabi/ -O
-
+```
 
 这样 /usr/arm-unknow-linux-gnueabi/usr/bin/qemu-arm 就成为这个 arm 系统
-的解释器了，注意，静态链接是必须的 wink.gif
+的解释器了，注意，静态链接是必须的 ;)
 
 接着，我们需要内核的支持
+
+```bash
 echo
 ':arm:M::\x7fELF\x01\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x28\x00:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/arm-unknow-linux-gnueabi/usr/bin/qemu-arm:'
 > > /proc/sys/fs/binfmt_misc/register
+```
 
-当然，要需要第三个主角，一个 bash wink.gif
+当然，要需要第三个主角，一个 bash
+
+```bash
 arm-unknow-linux-gnueabi-emerge bash -av
+```
 
 
 
@@ -45,9 +54,9 @@ arm-unknow-linux-gnueabi-emerge bash -av
 
 chroot /usr/arm-unknow-linux-gnueabi/ /bin/bash
 
-呵呵。 arm 结构的 bash 已经被运作起来咯 wink.gif
+呵呵。 arm 结构的 bash 已经被运作起来咯 ;)
 
 怎么样？
-试试执行 ls wink.gif 哈哈
+试试执行 ls 哈哈
 
 Good luck to every one 
