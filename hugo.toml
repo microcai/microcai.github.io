@@ -103,6 +103,11 @@ buildFuture = true
   weight = 12
 
 [[menu.main]]
+name = "金句集锦"
+  pageRef = "/collections.html"
+  weight = 13
+
+[[menu.main]]
   name = "归档"
   url = "/archive.html"
   weight = 20
