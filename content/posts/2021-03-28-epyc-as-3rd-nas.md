@@ -3,7 +3,7 @@ title: epyc deployed
 tags: [NAS, EPYC]
 url: /2021/03/28/epyc-as-3rd-nas.html
 ---
-去年的 [这篇文章](/2020/12/18/nas-upgraded.html) 里我受够了嵌入式 ATOM 处理器羸弱的性能而斥巨资购买了 锐龙 5600X 作为新的NAS机器的处理器。然而好景不长，这个新NAS才服役不到4个月，就被我[嫌弃了](/2021-03-07-pcie-shortage-problem.html)。在[这篇文章](/2021/03/07/pcie-shortage-problem.html) 的结尾，我提到了 *EPYC 的精髓在单路* 这句话。
+去年的 [这篇文章]({{< ref "/posts/2020-12-18-nas-upgraded.md" >}}) 里我受够了嵌入式 ATOM 处理器羸弱的性能而斥巨资购买了 锐龙 5600X 作为新的NAS机器的处理器。然而好景不长，这个新NAS才服役不到4个月，就被我[嫌弃了]({{< ref "/posts/2021-03-07-pcie-shortage-problem.md" >}})。在[这篇文章]({{< ref "/posts/2021-03-07-pcie-shortage-problem.md" >}}) 的结尾，我提到了 *EPYC 的精髓在单路* 这句话。
 这竟是我抛弃第二台NAS的导火索。
 
 起初，我购买 NAS 只是为了做一个下载机。开个 Download Station 下下高清的片子。后来我希望它能承载更多的任务，然而 A53 + 512M 的平台，无论如何无法承载更多。于是就有了第一台NAS。原谅我甚至不把那台DS216j看成第一台NAS。

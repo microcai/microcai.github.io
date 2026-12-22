@@ -20,7 +20,7 @@ gentoo 的 crossdev 工具虽然能方便的生成交叉工具链，但是编译
 
 一个虚拟机要如何运行呢？第一考虑是 qemu 运行一个 mips 虚拟机。
 
-然而我这次是使用 [十年前曾提过的 技术](https://microcai.org/2011/04/26/chrootarm.html)。只不过，当年使用的是 chroot。
+然而我这次是使用 [十年前曾提过的 技术]({{< ref "/posts/2011-04-26-chrootarm.md" >}})。只不过，当年使用的是 chroot。
 如今我重拾这个技术，并对 chroot 做一个升级，使用 systemd-nspawn 进行更高级的 chroot。
 
 

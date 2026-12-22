@@ -3,7 +3,7 @@ title: 三相的恒功率优势
 tags: [三相电]
 url: /2023/12/27/3pharse-talk-again.html
 ---
-在 [这篇](/2022/02/14/ev-charging-and-3phase-balance.html) 文章里，我曾经说，三相电是恒功率的。
+在 [这篇]({{< ref "/posts/2022-02-14-ev-charging-and-3phase-balance.md" >}}) 文章里，我曾经说，三相电是恒功率的。
 
 现在我用一张更直观的图演示这个结论。
 

@@ -3,7 +3,7 @@ title: FlyBuck的限制
 tags: [DCDC, 开关电源, Buck, FlyBuck]
 url: /2024/02/25/flybuck-limitation.html
 ---
-在 [这篇](/2024/02/21/power-on-pcb.html) 文章里，我夸奖了 flybuck 拓扑结构。
+在 [这篇]({{< ref "/posts/2024-02-21-power-on-pcb.md" >}}) 文章里，我夸奖了 flybuck 拓扑结构。
 
 不过，在实际使用的时候，发现 flybuck 并没有想象中那么美好。
 

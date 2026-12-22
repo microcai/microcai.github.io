@@ -5,7 +5,7 @@ url: /2024/11/01/function-signature-as-template-parameter.html
 ---
 # 序
 
-在 [上一篇](/2024/11/01/type-erasuer.html) 文章里，我提到了 std::function 的模板参数，是一个叫**函数签名** 的东西。
+在 [上一篇]({{< ref "/posts/2024-11-01-type-erasuer.md" >}}) 文章里，我提到了 std::function 的模板参数，是一个叫**函数签名** 的东西。
 
 什么是函数签名？
 

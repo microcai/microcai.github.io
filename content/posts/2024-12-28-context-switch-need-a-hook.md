@@ -199,7 +199,7 @@ ucontext 和 微软的Fiber没有特别差异。
 Boost.Context 里带的名为 fcontext_t 的接口，则多了一个切换的时候相互传的参数。最初 zcontext 就是模仿的 fcontext。
 准确的来说，是我先实现了 zcontext ，然后去研究 fcontext, 发现英雄所见略同的和 fcontext 在设计理念上撞车了。
 
-> 在十天前我在 [这篇](https://microcai.org/2024/12/18/why-boost-fcontext-is-fast.html) 文章里，就提到我先写了
+> 在十天前我在 [这篇]({{< ref "/posts/2024-12-18-why-boost-fcontext-is-fast.md" >}}) 文章里，就提到我先写了
 个 zcontext 然后发现和 fcontext 如出一辙。
 
 现在，我更进一步，把 zcontext 升级了，zcontext 将是最好的 有栈协程上下文切换API.

@@ -5,13 +5,13 @@ url: /2024/12/31/cross-compile-qt-app-by-clang.html
 ---
 # 准备工具链
 
-一个半月前，我研究了一下 [使用本机 clang 进行交叉编译](https://microcai.org/2024/11/16/cross-compile-by-clang.html)。那时候，是在本机 x86 上交叉编译 arm 和 mips 架构的软件。目标系统还是 linux 的。
+一个半月前，我研究了一下 [使用本机 clang 进行交叉编译]({{< ref "/posts/2024-11-16-cross-compile-by-clang.md" >}})。那时候，是在本机 x86 上交叉编译 arm 和 mips 架构的软件。目标系统还是 linux 的。
 
 交叉编译，需要使用交叉工具链。而使用本机clang进行交叉编译，只是将交叉工具链里的“编译器”换成了本机本就安装的 clang, 而 “头文件和库文件” 则是使用 archlinux 和 mips debian 的 rootfs 提供。
 缺啥库，qemu-user + chroot 进去后直接安装即可。
 
 关于如何进行异构chroot, 我在 [chroot to arm on an x86 Gentoo
-](https://microcai.org/2011/04/26/chrootarm.html) 和 [异构容器](https://microcai.org/2022/04/26/hybrid-container.html) 里分别讲述过。
+]({{< ref "/posts/2011-04-26-chrootarm.md" >}}) 和 [异构容器]({{< ref "/posts/2022-04-26-hybrid-container.md" >}}) 里分别讲述过。
 
 但是，一个合格的开发者，怎么可能只写 Linux 程序呢？
 

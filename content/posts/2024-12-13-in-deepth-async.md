@@ -239,5 +239,5 @@ asio 里的IO对象，其 async_xxx 系列函数，同时提供了 “co_await �
 
 [网络库常见的糟糕设计有哪些](https://www.jackarain.org/2024/06/07/network-library-design.html)
 
-[重叠IO（proactor）是最理想的IO模型](https://microcai.org/2024/11/19/proactor-is-better-than-reactor.html)
+[重叠IO（proactor）是最理想的IO模型]({{< ref "/posts/2024-11-19-proactor-is-better-than-reactor.md" >}})
 

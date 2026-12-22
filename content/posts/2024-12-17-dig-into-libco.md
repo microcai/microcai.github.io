@@ -8,7 +8,7 @@ url: /2024/12/17/dig-into-libco.html
 libco 是 腾讯开源的一个协程库。噱头很大，动不动就是承载了微信后台亿万并发。
 敢说个不马上被喷成狗头。但是我偏就是要对这些光有名头没啥技术的东西祛魅。
 
-[上一片文章](https://microcai.org/2024/12/16/dig-into-coroutine-lib.html) 里，点评了云风的 coroutine库，其中提到了 libco 犯了和云风一样的错。
+[上一片文章]({{< ref "/posts/2024-12-16-dig-into-coroutine-lib.md" >}}) 里，点评了云风的 coroutine库，其中提到了 libco 犯了和云风一样的错。
 
 其实 libco 的错误要比云风还要多的多。
 

@@ -5,7 +5,7 @@ url: /2024/02/02/awaitable-for-mcu.html
 ---
 # 序
 
-在 [这篇文章](/2023/12/08/cooperative-multitasking-in-mcu.html) 里，我为单片机编写了一个简单的 executor。
+在 [这篇文章]({{< ref "/posts/2023-12-08-cooperative-multitasking-in-mcu.md" >}}) 里，我为单片机编写了一个简单的 executor。
 然后利用这简单的 executor, 再搭配 Duff's device 就用上了 stackless coroutine 了。
 
 但是，Duff's device 也有其缺陷。最明显的就是，在 ASIO_CORO_REENTER(this){ xx } 的函数体里，无法定义变量，也无法使用 switch 指令。

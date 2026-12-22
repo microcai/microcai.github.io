@@ -3,7 +3,7 @@ title: boost.fcontext 为何快？
 tags: [c++, cpp, coroutine, boost, fcontext]
 url: /2024/12/18/why-boost-fcontext-is-fast.html
 ---
-在 [批评 libco](https://microcai.org/2024/12/17/dig-into-libco.html) 的 上下文切换代码的时候，我曾经说，协程的上下文切换代码，并不需要恢复所有的寄存器。
+在 [批评 libco]({{< ref "/posts/2024-12-17-dig-into-libco.md" >}}) 的 上下文切换代码的时候，我曾经说，协程的上下文切换代码，并不需要恢复所有的寄存器。
 只需要恢复调用约定里规定的 “非易失性寄存器”。
 
 只有操作系统进行抢占式调度的时候，才需要恢复所有的寄存器。因为抢占式调度，可以在任何时间任何地方中断线程。如果不恢复所有寄存器，则在线程的角度看来就是寄存器的值可以任何时间任何地方突然“自主改变”。

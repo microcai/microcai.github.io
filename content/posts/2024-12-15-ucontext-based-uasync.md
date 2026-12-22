@@ -41,7 +41,7 @@ asio 简直就是个“宇宙级” 的异步库。
 
 这就是 universal_fiber.h 和 universal_async.hpp 的威力。
 
-关于那个无栈协程 universal_async.hpp 的分析，参考 [这篇文章](https://microcai.org/2024/12/08/super-lightweight-iocp-coroutine.html)
+关于那个无栈协程 universal_async.hpp 的分析，参考 [这篇文章]({{< ref "/posts/2024-12-08-super-lightweight-iocp-coroutine.md" >}})
 
 今天我们分析这个有栈协程库。
 
