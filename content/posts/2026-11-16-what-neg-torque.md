@@ -1,5 +1,5 @@
 ---
-title: 神密的负扭矩
+title: 神秘的负扭矩
 tags: [control, foc]
 url: /2026/11/16/what-neg-torque.html
 ---
