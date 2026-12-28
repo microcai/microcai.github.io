@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif">
+  <style>
+    .cap{fill:#8b95a1;font-size:14px;text-anchor:middle}
+    .ttl{fill:#8b95a1;font-size:16px;text-anchor:middle}
+    .bx{fill:#35657f;stroke:#8b95a1;stroke-width:1.5}
+    .gr{fill:#4b5563;stroke:#8b95a1;stroke-width:1.5}
+    .am{fill:#8a5f3d;stroke:#8b95a1;stroke-width:1.5}
+    .wt{fill:#ffffff;font-size:16px;text-anchor:middle}
+    .ln{stroke:#8b95a1;stroke-width:1.8;fill:none}
+    .dash{stroke:#8b95a1;stroke-width:1.6;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b95a1"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="440" y="26">异步电机 = 一台次级短路的变压器</text>
+
+  <path class="dash" d="M 585 74 C 500 40 380 40 304 72" marker-end="url(#arr2)"/>
+  <text class="cap" x="440" y="72">按互感折算进定子电流</text>
+
+  <rect class="gr" x="20" y="80" width="120" height="64" rx="6"/>
+  <text class="wt" x="80" y="118">逆变器</text>
+  <path class="ln" d="M 144 112 L 206 112" marker-end="url(#arr2)"/>
+
+  <rect class="bx" x="210" y="80" width="180" height="64" rx="6"/>
+  <text class="wt" x="300" y="118">定子三相绕组</text>
+  <text class="cap" x="300" y="162">＝初级</text>
+  <path class="ln" d="M 394 112 L 414 112" marker-end="url(#arr2)"/>
+
+  <rect class="gr" x="420" y="80" width="34" height="85" rx="3"/>
+  <text class="cap" x="437" y="182">铁芯与气隙</text>
+  <path class="ln" d="M 458 112 L 486 112" marker-end="url(#arr2)"/>
+
+  <rect class="bx" x="490" y="80" width="190" height="64" rx="6"/>
+  <text class="wt" x="585" y="118">鼠笼导条与端环</text>
+  <text class="cap" x="585" y="162">＝次级</text>
+
+  <rect class="am" x="700" y="80" width="160" height="64" rx="6"/>
+  <text class="wt" x="780" y="118">转子侧无接线</text>
+
+  <path class="dash" d="M 360 146 C 356 175 350 186 344 200" marker-end="url(#arr2)"/>
+  <rect class="gr" x="200" y="206" width="400" height="48" rx="6"/>
+  <text class="wt" x="400" y="236">端子能读到：三相电流、母线电压、占空比</text>
+
+  <path class="dash" d="M 622 168 C 642 200 646 232 640 262" marker-end="url(#arr2)"/>
+  <rect class="am" x="470" y="270" width="300" height="48" rx="6"/>
+  <text class="wt" x="620" y="300">转子电流在内部环流，无处采样</text>
+
+  <rect class="am" x="90" y="345" width="700" height="52" rx="6"/>
+  <text class="wt" x="440" y="378">从端子看进去，它是一台次级短路的变压器：读到的电流里含着转子的折算分量</text>
+</svg>

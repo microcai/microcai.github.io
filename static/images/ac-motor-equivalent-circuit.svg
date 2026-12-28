@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif">
+  <style>
+    .cap{fill:#8b95a1;font-size:14px}
+    .ttl{fill:#8b95a1;font-size:16px;text-anchor:middle}
+    .am{fill:#8a5f3d;stroke:#8b95a1;stroke-width:1.5}
+    .wt{fill:#ffffff;font-size:16px;text-anchor:middle}
+    .ln{stroke:#8b95a1;stroke-width:1.8;fill:none}
+  </style>
+
+  <text class="ttl" x="440" y="30">每一相的等效电路（转子侧已折算到定子侧）</text>
+
+  <circle class="ln" cx="110" cy="190" r="28"/>
+  <path class="ln" d="M 94 190 C 100 176 106 204 112 190 C 118 176 124 204 128 190"/>
+  <text class="cap" x="150" y="194">相电压</text>
+
+  <path class="ln" d="M 110 162 L 110 90 L 200 90"/>
+  <text class="cap" x="250" y="128">定子电流</text>
+
+  <path class="ln" d="M 200 90 L 215 90 L 222 76 L 236 104 L 250 76 L 264 104 L 278 76 L 285 90 L 300 90"/>
+  <text class="cap" x="245" y="60">定子电阻</text>
+
+  <path class="ln" d="M 300 90 a 12 12 0 0 1 24 0 a 12 12 0 0 1 24 0 a 12 12 0 0 1 24 0 L 520 90"/>
+  <text class="cap" x="336" y="60">定子漏感</text>
+
+  <circle cx="520" cy="90" r="4" fill="#8b95a1"/>
+  <path class="ln" d="M 520 94 L 520 140"/>
+  <text class="cap" x="425" y="118">励磁电流</text>
+  <path class="ln" d="M 520 140 a 12 12 0 0 1 0 24 a 12 12 0 0 1 0 24 a 12 12 0 0 1 0 24 L 520 320"/>
+  <text class="cap" x="548" y="222">励磁电感</text>
+  <text class="cap" x="540" y="262">挂着主磁通</text>
+
+  <path class="ln" d="M 520 90 L 700 90 L 700 112"/>
+  <text class="cap" x="585" y="118">转矩电流</text>
+  <path class="ln" d="M 700 112 L 714 124 L 686 148 L 714 172 L 700 184 L 700 210"/>
+  <text class="cap" x="730" y="150">折算转子电阻</text>
+  <text class="cap" x="730" y="176">阻值随转差率变</text>
+  <path class="ln" d="M 700 210 a 12 12 0 0 1 0 24 a 12 12 0 0 1 0 24 a 12 12 0 0 1 0 24 L 700 320"/>
+  <text class="cap" x="730" y="250">转子电感</text>
+
+  <path class="ln" d="M 110 218 L 110 320 L 700 320"/>
+
+  <text class="cap" text-anchor="middle" x="440" y="368">负载支路里流的频率不是电源频率，而是 电源频率 − 转子速度</text>
+
+  <rect class="am" x="90" y="396" width="700" height="52" rx="6"/>
+  <text class="wt" x="440" y="429">节点天然把定子电流劈成两份：励磁那一份挂主磁通，转矩那一份建转子磁场</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif">
+  <style>
+    .cap{fill:#8b95a1;font-size:14px;text-anchor:middle}
+    .ttl{fill:#8b95a1;font-size:16px;text-anchor:middle}
+    .bx{fill:#35657f;stroke:#8b95a1;stroke-width:1.5}
+    .gr{fill:#4b5563;stroke:#8b95a1;stroke-width:1.5}
+    .am{fill:#8a5f3d;stroke:#8b95a1;stroke-width:1.5}
+    .wt{fill:#ffffff;font-size:16px;text-anchor:middle}
+    .ln{stroke:#8b95a1;stroke-width:1.8;fill:none}
+    .dash{stroke:#8b95a1;stroke-width:1.6;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b95a1"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="440" y="26">减法与折算：算不出来的那个量是总磁链本身</text>
+
+  <rect class="bx" x="40" y="58" width="390" height="54" rx="6"/>
+  <text class="wt" x="235" y="92">定子总磁链：绕组匝链的全部</text>
+
+  <path class="ln" d="M 48 132 L 48 262"/>
+  <path class="ln" d="M 48 132 L 58 132"/>
+  <path class="ln" d="M 48 262 L 58 262"/>
+
+  <rect class="gr" x="60" y="132" width="350" height="50" rx="6"/>
+  <text class="wt" x="235" y="163">漏磁：定子电流自己匝链的</text>
+  <text class="cap" x="235" y="200">定子电流乘定子漏感 —— 可算</text>
+
+  <rect class="bx" x="60" y="212" width="350" height="50" rx="6"/>
+  <text class="wt" x="235" y="243">主磁通：两拨安匝共同建立的</text>
+  <text class="cap" x="235" y="280">扣掉漏磁，剩下的就是它</text>
+
+  <rect class="bx" x="460" y="58" width="390" height="54" rx="6"/>
+  <text class="wt" x="655" y="92">折算到转子侧：按转子电感与互感之比</text>
+  <text class="cap" x="655" y="132">再补上定子电流穿过转子绕组的那一项</text>
+
+  <rect class="am" x="460" y="152" width="390" height="54" rx="6"/>
+  <text class="wt" x="655" y="186">缺口：总磁链本身算不出</text>
+  <text class="cap" x="655" y="226">它含转子那一份，不能由定子电流乘一个电感得到</text>
+
+  <rect class="bx" x="460" y="240" width="390" height="54" rx="6"/>
+  <text class="wt" x="655" y="274">唯一出路：定子电压方程开环积分</text>
+  <text class="cap" x="655" y="314">扣掉电阻压降，剩下的就是磁链变化率 —— 不碰转子参数</text>
+
+  <path class="dash" d="M 414 236 C 434 220 438 206 452 194" marker-end="url(#arr4)"/>
+
+  <rect class="am" x="60" y="336" width="780" height="52" rx="6"/>
+  <text class="wt" x="450" y="369">减法有落点，前提是拿到总磁链 —— 而它只能靠开环积分</text>
+</svg>

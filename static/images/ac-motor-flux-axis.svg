@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif">
+  <style>
+    .cap{fill:#8b95a1;font-size:14px;text-anchor:middle}
+    .ttl{fill:#8b95a1;font-size:16px;text-anchor:middle}
+    .bx{fill:#35657f;stroke:#8b95a1;stroke-width:1.5}
+    .am{fill:#8a5f3d;stroke:#8b95a1;stroke-width:1.5}
+    .wt{fill:#ffffff;font-size:16px;text-anchor:middle}
+    .ln{stroke:#8b95a1;stroke-width:1.8;fill:none}
+    .vec{stroke:#7fa8c9;stroke-width:3;fill:none}
+    .dash{stroke:#8b95a1;stroke-width:1.6;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs>
+    <marker id="arr7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b95a1"/>
+    </marker>
+    <marker id="arr8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7fa8c9"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="440" y="26">直角三角形：直角顶点落在定子磁链上</text>
+
+  <path class="dash" d="M 260 320 L 368 117" marker-end="url(#arr7)"/>
+  <rect class="bx" x="385" y="95" width="160" height="40" rx="6"/>
+  <text class="wt" x="465" y="121">D轴 = 定子磁链</text>
+
+  <path class="dash" d="M 260 320 L 136 254" marker-end="url(#arr7)"/>
+  <rect class="bx" x="80" y="205" width="90" height="40" rx="6"/>
+  <text class="wt" x="125" y="231">Q轴</text>
+
+  <path class="vec" d="M 260 320 L 321 205" marker-end="url(#arr8)"/>
+  <rect class="bx" x="60" y="300" width="150" height="40" rx="6"/>
+  <text class="wt" x="135" y="326">励磁电流（勾）</text>
+
+  <path class="vec" d="M 321 205 L 237 160" marker-end="url(#arr8)"/>
+  <rect class="bx" x="85" y="130" width="140" height="40" rx="6"/>
+  <text class="wt" x="155" y="156">转矩电流（股）</text>
+
+  <path class="vec" d="M 260 320 L 237 160" marker-end="url(#arr8)"/>
+  <rect class="bx" x="300" y="290" width="130" height="40" rx="6"/>
+  <text class="wt" x="365" y="316">定子电流（弦）</text>
+
+  <circle cx="260" cy="320" r="4" fill="#8b95a1"/>
+  <path class="ln" d="M 314.4 217.4 L 302 210.8 L 308.6 198.4"/>
+  <text class="cap" x="365" y="200">直角</text>
+
+  <rect class="bx" x="560" y="95" width="300" height="52" rx="6"/>
+  <text class="wt" x="710" y="127">磁链与励磁电流同方向</text>
+  <text class="cap" x="710" y="167">励磁支路是纯电感，只差一个标量</text>
+
+  <rect class="bx" x="560" y="185" width="300" height="52" rx="6"/>
+  <text class="wt" x="710" y="217">转矩电流垂直于磁链</text>
+  <text class="cap" x="710" y="257">支路里只剩电阻时才成立 —— 转子漏感忽略</text>
+
+  <rect class="am" x="560" y="275" width="300" height="52" rx="6"/>
+  <text class="wt" x="710" y="307">轴偏一点，两份互相掺</text>
+  <text class="cap" x="710" y="347">投影里各掺进对方一份，分解就废了</text>
+
+  <rect class="am" x="60" y="395" width="780" height="52" rx="6"/>
+  <text class="wt" x="450" y="427">直角顶点落在定子磁链上 —— 直轴只能钉在定子磁链的角度</text>
+</svg>

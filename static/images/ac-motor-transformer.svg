@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif">
+  <style>
+    .cap{fill:#8b95a1;font-size:14px;text-anchor:middle}
+    .ttl{fill:#8b95a1;font-size:16px;text-anchor:middle}
+    .bx{fill:#35657f;stroke:#8b95a1;stroke-width:1.5}
+    .gr{fill:#4b5563;stroke:#8b95a1;stroke-width:1.5}
+    .am{fill:#8a5f3d;stroke:#8b95a1;stroke-width:1.5}
+    .wt{fill:#ffffff;font-size:16px;text-anchor:middle}
+    .ln{stroke:#8b95a1;stroke-width:1.8;fill:none}
+    .dash{stroke:#8b95a1;stroke-width:1.6;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b95a1"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="440" y="26">理想变压器：初级电流里为什么混进了次级的成分</text>
+
+  <rect class="gr" x="30" y="70" width="110" height="70" rx="6"/>
+  <text class="wt" x="85" y="110">交流电源</text>
+  <path class="ln" d="M 144 105 L 196 105" marker-end="url(#arr)"/>
+
+  <rect class="bx" x="200" y="70" width="140" height="70" rx="6"/>
+  <text class="wt" x="270" y="110">初级线圈</text>
+  <path class="ln" d="M 344 105 L 375 105" marker-end="url(#arr)"/>
+
+  <text class="cap" x="397" y="46">主磁通</text>
+  <rect class="gr" x="380" y="55" width="34" height="110" rx="3"/>
+  <text class="cap" x="397" y="182">铁芯</text>
+  <path class="ln" d="M 418 105 L 436 105" marker-end="url(#arr)"/>
+
+  <rect class="bx" x="440" y="70" width="140" height="70" rx="6"/>
+  <text class="wt" x="510" y="110">次级线圈</text>
+  <path class="ln" d="M 584 105 L 636 105" marker-end="url(#arr)"/>
+
+  <rect class="gr" x="640" y="70" width="110" height="70" rx="6"/>
+  <text class="wt" x="695" y="110">负载</text>
+
+  <path class="ln" d="M 270 144 L 270 201" marker-end="url(#arr)"/>
+
+  <rect class="am" x="120" y="205" width="330" height="48" rx="6"/>
+  <text class="wt" x="275" y="235">初级电流 = 励磁分量 + 负载分量</text>
+
+  <path class="ln" d="M 260 257 L 260 286" marker-end="url(#arr)"/>
+  <path class="ln" d="M 300 253 C 420 262 500 270 576 286" marker-end="url(#arr)"/>
+
+  <rect class="bx" x="120" y="290" width="280" height="48" rx="6"/>
+  <text class="wt" x="260" y="320">励磁分量：建立主磁通</text>
+
+  <rect class="bx" x="420" y="290" width="320" height="48" rx="6"/>
+  <text class="wt" x="580" y="320">负载分量：次级折算过来的</text>
+
+  <path class="dash" d="M 512 144 C 560 200 600 240 640 282" marker-end="url(#arr)"/>
+  <text class="cap" x="706" y="222">按匝比折算</text>
+
+  <rect class="am" x="120" y="362" width="660" height="50" rx="6"/>
+  <text class="wt" x="450" y="393">次级的电流按匝比折算进初级 —— 初级电流里混进了次级的成分</text>
+</svg>
